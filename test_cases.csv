@@ -1,0 +1,8 @@
+Test_ID,Input,Expected_Result
+TC01,Open app without uploading a file,Sample dashboard appears
+TC02,Upload a valid CSV,Dashboard analyses uploaded data
+TC03,Upload CSV missing a required column,Clear validation error appears
+TC04,Include non-numeric marks,Invalid rows are excluded
+TC05,Student average below selected threshold,Student appears in at-risk table
+TC06,No API key configured,Built-in summary appears
+TC07,Invalid API key,Built-in summary fallback appears
